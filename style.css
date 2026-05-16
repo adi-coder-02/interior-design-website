@@ -1,0 +1,318 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background-color: white;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Navigation */
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #999;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    position: relative;
+}
+
+.hero img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Hero Text */
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.hero-text h1{
+    font-size: 50px;
+}
+
+.hero-text p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* =========================
+   INTRO SECTION
+========================= */
+
+.intro{
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.intro h2{
+    margin-bottom: 20px;
+}
+
+/* =========================
+   CARDS SECTION
+========================= */
+
+.services-preview,
+.services-container,
+.pricing-container,
+.gallery-images,
+.contact-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 10%;
+}
+
+/* Card Design */
+.card{
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin: 15px 0;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    text-align: center;
+    padding: 40px 0;
+}
+
+.gallery-images img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.about-image img{
+    width: 400px;
+    border-radius: 10px;
+}
+
+.about-text{
+    flex: 1;
+}
+
+/* =========================
+   SERVICES PAGE
+========================= */
+
+.services-page{
+    text-align: center;
+    padding: 60px 0;
+}
+
+/* =========================
+   PRICING PAGE
+========================= */
+
+.pricing{
+    text-align: center;
+    padding: 60px 0;
+}
+
+/* Pricing Box */
+.price-box{
+    background-color: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.price-box h3{
+    margin: 15px 0;
+    color: #777;
+}
+
+.price-box p{
+    margin: 10px 0;
+}
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact{
+    padding: 60px 10%;
+}
+
+.contact h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Form */
+form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea{
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+form button{
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #444;
+}
+
+/* Contact Info */
+.contact-info{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 768px){
+
+    /* Header */
+    header{
+        flex-direction: column;
+    }
+
+    nav ul{
+        margin-top: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li{
+        margin: 10px 0;
+    }
+
+    /* Hero Text */
+    .hero-text h1{
+        font-size: 35px;
+    }
+
+    .hero-text p{
+        font-size: 16px;
+    }
+
+    /* About Section */
+    .about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img{
+        width: 100%;
+    }
+
+    /* Contact Form */
+    form{
+        width: 100%;
+    }
+}
